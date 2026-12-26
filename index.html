@@ -95,7 +95,7 @@
       margin: 1.75rem 0 0.5rem;
       color: var(--accent);
     }
-    section.policy p, section.policy li { margin: 0.5rem 0; }
+    section.policy p, section.policy li { margin: 0.5rem 0; overflow-wrap: anywhere; }
     section.policy ul { padding-left: 1.4rem; }
     a { color: var(--accent); }
     footer.page {
@@ -132,7 +132,7 @@
     <!-- ==================== DEUTSCH ==================== -->
     <section class="policy" id="de" lang="de">
       <h2>Datenschutzerklärung</h2>
-      <p class="stand">Stand: 15.&nbsp;Oktober 2026</p>
+      <p class="stand">Stand: 24.&nbsp;Dezember 2026</p>
 
       <h3>Wer wir sind</h3>
       <p>ScoreSmith ist eine Android-App zum Zählen von Punkten bei Brett-, Karten- und Würfelspielen.</p>
@@ -174,9 +174,11 @@
         Backup-Datei in einen <strong>von dir gewählten Ordner</strong> auf deinem Gerät. Auch
         diese Datei verlässt das Gerät nicht durch die App.</p>
       <p>Zusätzlich kann Android selbst (Android-Backup-Dienst) App-Daten in deinem Google-Konto
-        sichern, sofern du diese Systemfunktion in den Android-Einstellungen aktiviert hast.
-        Dieser Vorgang wird vom Betriebssystem durchgeführt und unterliegt der
-        Datenschutzerklärung von Google.</p>
+        sichern und bei einem Gerätewechsel übertragen, sofern du diese Systemfunktion in den
+        Android-Einstellungen aktiviert hast. Das umfasst die lokal gespeicherten Spiele, Partien
+        und App-Einstellungen. Dieser Vorgang wird vom Betriebssystem durchgeführt und unterliegt
+        der Datenschutzerklärung von Google; du kannst ihn in den Android-Einstellungen
+        deaktivieren.</p>
 
       <h3>Berechtigungen</h3>
       <p>Die App fragt während der Nutzung keine Berechtigung ab. Sie enthält nur
@@ -197,9 +199,22 @@
       <p>Die App hat <strong>keine</strong> Internet-, Standort-, Kamera-, Mikrofon- oder
         Kontaktberechtigung.</p>
 
+      <h3>Schätzrunde: QR-Codes zwischen Geräten</h3>
+      <p>Im Spielmodul Schätzrunde kann jeder am eigenen Handy mitspielen. Die Handys am Tisch
+        tauschen Fragen und Schätzungen dann über QR-Codes aus: Ein Handy zeigt den Code an, ein
+        anderes scannt ihn. Dabei gibt es <strong>keinen Server</strong>, die Daten gehen nur von
+        Bildschirm zu Kamera. Der Code zum Beitreten enthält auch die Namen der Mitspieler dieser
+        Partie. Wer ohne eigenes Handy mitspielt, gibt alles auf dem Handy des Gastgebers ein.</p>
+      <p>Die App scannt mit dem Code-Scanner der Google-Play-Dienste. Sie selbst hat dafür keine
+        Kameraberechtigung und bekommt nur den gelesenen Text. Nach Angaben von Google verarbeitet
+        der Scanner das Bild auf dem Gerät und speichert weder Bild noch Ergebnis. Die
+        Google-Play-Dienste können dabei technische Diagnose- und Nutzungsdaten (z.&nbsp;B.
+        Gerätemodell und App-Version) an Google senden. Den Scanner laden sie bei Bedarf selbst
+        herunter. Für den Scanner gelten die Datenschutzbestimmungen von Google.</p>
+
       <h3>KI-Hilfe</h3>
-      <p>Die App erstellt auf Wunsch einen Text-Prompt (für Formeln, ein ganzes Spiel oder
-        Kategorie-Vorschläge), den du selbst kopierst und in einen KI-Dienst deiner Wahl
+      <p>Die App erstellt auf Wunsch einen Text-Prompt (für Formeln, ein ganzes Spiel, ein
+        Turnier, Kategorie-Vorschläge oder die Antworten der Schätzrunde), den du selbst kopierst und in einen KI-Dienst deiner Wahl
         einfügst. Die App selbst ruft <strong>keinen KI-Dienst auf und überträgt
         nichts</strong>. Fügst du eine KI-Antwort wieder ein, wird die Zwischenablage nur lokal
         und nur auf deinen ausdrücklichen Knopfdruck gelesen – ihr Inhalt verlässt dein Gerät
@@ -268,7 +283,7 @@
     <!-- ==================== ENGLISH ==================== -->
     <section class="policy" id="en" lang="en">
       <h2>Privacy Policy</h2>
-      <p class="stand">Effective date: October&nbsp;15, 2026</p>
+      <p class="stand">Effective date: December&nbsp;24, 2026</p>
 
       <h3>Who we are</h3>
       <p>ScoreSmith is an Android app for keeping score in board, card, and dice games.</p>
@@ -309,9 +324,10 @@
         <strong>folder you choose</strong> on your device. The app never uploads this file
         anywhere.</p>
       <p>Independently of the app, Android’s system backup service may back up app data to your
-        Google account if you have enabled that system feature in your Android settings. That
-        process is performed by the operating system and governed by Google’s privacy
-        policy.</p>
+        Google account and transfer it when you switch devices, if you have enabled that system
+        feature in your Android settings. This covers the locally stored games, matches, and app
+        settings. That process is performed by the operating system and governed by Google’s
+        privacy policy; you can disable it in Android’s settings.</p>
 
       <h3>Permissions</h3>
       <p>The app never asks for a permission while you use it. It only contains permissions that
@@ -331,9 +347,22 @@
       <p>The app has <strong>no</strong> internet, location, camera, microphone, or contacts
         permission.</p>
 
+      <h3>Guesstimate: QR codes between devices</h3>
+      <p>In the Guesstimate game module, everyone can play on their own phone. The phones at the
+        table then exchange questions and guesses via QR codes: one phone shows the code, another
+        scans it. There is <strong>no server</strong>; the data only travels from screen to
+        camera. The code for joining also contains the names of the players in that match. Anyone
+        playing without their own phone enters everything on the host’s phone.</p>
+      <p>The app scans with the code scanner of Google Play services. The app itself has no camera
+        permission for this and only receives the text that was read. According to Google, the
+        scanner processes the image on the device and stores neither the image nor the result. In
+        the process, Google Play services may send technical diagnostic and usage data (e.g.
+        device model and app version) to Google. They download the scanner themselves when needed.
+        Google’s privacy policies apply to the scanner.</p>
+
       <h3>AI assistance</h3>
-      <p>On request the app builds a text prompt (for formulas, a whole game, or category
-        suggestions) that you copy yourself and paste into an AI service of your choice. The app
+      <p>On request the app builds a text prompt (for formulas, a whole game, a tournament,
+        category suggestions, or the answers in Guesstimate) that you copy yourself and paste into an AI service of your choice. The app
         itself <strong>never calls an AI service and transmits nothing</strong>. When you paste
         an AI answer back, the clipboard is read locally and only on your explicit tap – its
         content never leaves your device. Anything you paste into third-party services is
